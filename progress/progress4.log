@@ -1,0 +1,3 @@
+START n=4 (rules 1 + 4 only)
+FINISHED n=4 nodes=5 solutions=0 time=0s
+No such pi => t(4) <= 1
