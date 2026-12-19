@@ -1,0 +1,3 @@
+START n=10 (all 4 rules)
+FINISHED n=10 nodes=368 solutions=0 time=0s
+No such pi => t(10) <= 7

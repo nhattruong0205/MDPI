@@ -1,0 +1,3 @@
+START n=9 (all 4 rules)
+FINISHED n=9 nodes=128 solutions=0 time=0s
+No such pi => t(9) <= 6

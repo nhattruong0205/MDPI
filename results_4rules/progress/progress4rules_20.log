@@ -1,0 +1,5 @@
+START n=20 (all 4 rules)
+[LOG] t=0h01m nodes=57671680 (0.96M/s) sols=0 done~38.507130% depth=9 path: 8 12 15 2 7 5 1 9
+[LOG] t=0h02m nodes=114294784 (0.94M/s) sols=0 done~74.895291% depth=12 path: 14 12 5 1 4 17 3 11 ...
+FINISHED n=20 nodes=152846701 solutions=0 time=162s
+No such pi => t(20) <= 17

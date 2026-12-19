@@ -1,0 +1,3 @@
+START n=15 (all 4 rules)
+FINISHED n=15 nodes=125531 solutions=0 time=0s
+No such pi => t(15) <= 12

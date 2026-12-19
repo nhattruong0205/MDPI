@@ -1,0 +1,3 @@
+START n=8 (all 4 rules)
+FINISHED n=8 nodes=54 solutions=0 time=0s
+No such pi => t(8) <= 5

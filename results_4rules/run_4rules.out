@@ -1,0 +1,122 @@
+===== n=2 =====
+START n=2 (all 4 rules)
+FINISHED n=2 nodes=1 solutions=0 time=0s
+No such pi  =>  t(2) <= -1
+
+===== n=3 =====
+START n=3 (all 4 rules)
+SOLUTION: 0 2 1
+FINISHED n=3 nodes=3 solutions=1 time=0s
+
+===== n=4 =====
+START n=4 (all 4 rules)
+FINISHED n=4 nodes=2 solutions=0 time=0s
+No such pi  =>  t(4) <= 1
+
+===== n=5 =====
+START n=5 (all 4 rules)
+SOLUTION: 0 2 4 1 3
+SOLUTION: 0 3 1 4 2
+FINISHED n=5 nodes=9 solutions=2 time=0s
+
+===== n=6 =====
+START n=6 (all 4 rules)
+FINISHED n=6 nodes=9 solutions=0 time=0s
+No such pi  =>  t(6) <= 3
+
+===== n=7 =====
+START n=7 (all 4 rules)
+SOLUTION: 0 3 6 2 5 1 4
+SOLUTION: 0 5 3 1 6 4 2
+FINISHED n=7 nodes=25 solutions=2 time=0s
+
+===== n=8 =====
+START n=8 (all 4 rules)
+FINISHED n=8 nodes=54 solutions=0 time=0s
+No such pi  =>  t(8) <= 5
+
+===== n=9 =====
+START n=9 (all 4 rules)
+FINISHED n=9 nodes=128 solutions=0 time=0s
+No such pi  =>  t(9) <= 6
+
+===== n=10 =====
+START n=10 (all 4 rules)
+FINISHED n=10 nodes=368 solutions=0 time=0s
+No such pi  =>  t(10) <= 7
+
+===== n=11 =====
+START n=11 (all 4 rules)
+SOLUTION: 0 2 4 6 8 10 1 3 5 7 9
+SOLUTION: 0 6 1 7 2 8 3 9 4 10 5
+SOLUTION: 0 7 3 10 6 2 9 5 1 8 4
+SOLUTION: 0 8 5 2 10 7 4 1 9 6 3
+FINISHED n=11 nodes=1021 solutions=4 time=0s
+
+===== n=12 =====
+START n=12 (all 4 rules)
+FINISHED n=12 nodes=3410 solutions=0 time=0s
+No such pi  =>  t(12) <= 9
+
+===== n=13 =====
+START n=13 (all 4 rules)
+SOLUTION: 0 2 4 6 8 10 12 1 3 5 7 9 11
+SOLUTION: 0 6 12 5 11 4 10 3 9 2 8 1 7
+SOLUTION: 0 7 1 8 2 9 3 10 4 11 5 12 6
+SOLUTION: 0 11 9 7 5 3 1 12 10 8 6 4 2
+FINISHED n=13 nodes=10154 solutions=4 time=0s
+
+===== n=14 =====
+START n=14 (all 4 rules)
+FINISHED n=14 nodes=37402 solutions=0 time=0s
+No such pi  =>  t(14) <= 11
+
+===== n=15 =====
+START n=15 (all 4 rules)
+FINISHED n=15 nodes=125531 solutions=0 time=0s
+No such pi  =>  t(15) <= 12
+
+===== n=16 =====
+START n=16 (all 4 rules)
+FINISHED n=16 nodes=509489 solutions=0 time=0s
+No such pi  =>  t(16) <= 13
+
+===== n=17 =====
+START n=17 (all 4 rules)
+SOLUTION: 0 3 6 9 12 15 1 4 7 10 13 16 2 5 8 11 14
+SOLUTION: 0 5 10 15 3 8 13 1 6 11 16 4 9 14 2 7 12
+SOLUTION: 0 6 12 1 7 13 2 8 14 3 9 15 4 10 16 5 11
+SOLUTION: 0 7 14 4 11 1 8 15 5 12 2 9 16 6 13 3 10
+SOLUTION: 0 10 3 13 6 16 9 2 12 5 15 8 1 11 4 14 7
+SOLUTION: 0 11 5 16 10 4 15 9 3 14 8 2 13 7 1 12 6
+SOLUTION: 0 12 7 2 14 9 4 16 11 6 1 13 8 3 15 10 5
+SOLUTION: 0 14 11 8 5 2 16 13 10 7 4 1 15 12 9 6 3
+FINISHED n=17 nodes=1862781 solutions=8 time=2s
+
+===== n=18 =====
+START n=18 (all 4 rules)
+FINISHED n=18 nodes=8266141 solutions=0 time=8s
+No such pi  =>  t(18) <= 15
+
+===== n=19 =====
+START n=19 (all 4 rules)
+SOLUTION: 0 2 4 6 8 10 12 14 16 18 1 3 5 7 9 11 13 15 17
+SOLUTION: 0 3 6 9 12 15 18 2 5 8 11 14 17 1 4 7 10 13 16
+SOLUTION: 0 10 1 11 2 12 3 13 4 14 5 15 6 16 7 17 8 18 9
+SOLUTION: 0 13 7 1 14 8 2 15 9 3 16 10 4 17 11 5 18 12 6
+SOLUTION: 0 14 9 4 18 13 8 3 17 12 7 2 16 11 6 1 15 10 5
+SOLUTION: 0 15 11 7 3 18 14 10 6 2 17 13 9 5 1 16 12 8 4
+FINISHED n=19 nodes=32117653 solutions=6 time=32s
+
+===== n=20 =====
+START n=20 (all 4 rules)
+[LOG] t=0h01m nodes=57671680 (0.96M/s) sols=0 done~38.507130% depth=9 path: 8 12 15 2 7 5 1 9
+[LOG] t=0h02m nodes=114294784 (0.94M/s) sols=0 done~74.895291% depth=12 path: 14 12 5 1 4 17 3 11 ...
+FINISHED n=20 nodes=152846701 solutions=0 time=162s
+No such pi  =>  t(20) <= 17
+
+===== n=21 =====
+START n=21 (all 4 rules)
+[LOG] t=0h01m nodes=54525952 (0.91M/s) sols=0 done~9.039543% depth=13 path: 3 14 2 10 8 17 12 4 ...
+[STOP] t=0h01m nodes=58407256 (0.91M/s) sols=0 done~9.727230% depth=10 path: 3 16 2 7 17 1 8 12 ...
+Checkpoint saved to results_4rules/ckpt21.txt. Run again to resume.
